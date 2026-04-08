@@ -6,17 +6,54 @@
     --bg: #0d0d0d;
 }
 
+.logo h1 {
+    font-family: 'Newsreader', serif;
+    font-family: 'Handjet', sans-serif;
+
+}
+
 .logo {
     position: fixed;
-    color: var(--text);
+    /* Esto hace que NO se mueva al hacer scroll */
     top: 0;
-    right: 0;
-    border: 3px solid rgb(161, 27, 27);
+    left: 0;
     width: 100%;
-    background-color: var(--primary);
-    text-align: center;
-    display: flex;
+    z-index: 1000;
+    /* Asegura que el menú siempre esté por encima de las imágenes o texto */
 
+    /* Para mandar el menú a la derecha: */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: var(--primary);
+    padding: 10px 50px;
+    box-sizing: border-box;
+}
+
+.menu {
+    display: flex;
+    /* Para que los botones del menú estén uno al lado del otro */
+    list-style: none;
+    gap: 20px;
+    margin: 0;
+}
+
+
+/* Esto le dice al navegador: "busca los enlaces (a) dentro de .menu" */
+.menu a {
+    color: var(--text);
+    text-decoration: none;
+    /* Esto quita la línea de subrayado si no la quieres */
+    border-color: var(--text);
+    text-align: center;
+}
+
+.menu a:hover {}
+
+
+main {
+    margin-top: 155px;
 
 }
 
